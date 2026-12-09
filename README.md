@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Antonello
 
-<!--
-**AntonioFilice/AntonioFilice** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm interested in financial risk, portfolio analysis and financial markets.
 
-Here are some ideas to get you started:
+I'm preparing for the CFA Level I exam and building projects that connect finance concepts with Python and Excel.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current project
+
+- **Portfolio Risk Dashboard** — in progress. A project to analyze portfolio returns, volatility, correlations and drawdowns, with VaR and Expected Shortfall planned.
+
+## Tools
+
+- Python
+- Excel
+
+## Topics I'm exploring
+
+Portfolio risk · Asset allocation · Fixed income · Equity markets
